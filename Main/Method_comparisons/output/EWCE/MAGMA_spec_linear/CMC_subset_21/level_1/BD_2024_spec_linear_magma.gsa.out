@@ -1,0 +1,31 @@
+# TOTAL_GENES = 13995
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+Astro          COVAR   13995    -0.043259   -0.0028227      0.14682      0.61586
+Chandelier     COVAR   13995      0.99021      0.02924      0.31982   0.00098217
+Endo           COVAR   13995     -0.28591    -0.025609      0.10263      0.99733
+Immune         COVAR   13995     -0.26545    -0.028111     0.088744      0.99861
+L2/3_IT        COVAR   13995       1.8694       0.0458      0.39609   1.1939e-06
+L4_IT          COVAR   13995       1.3238     0.036223       0.3557   9.9323e-05
+L5_ET          COVAR   13995      0.76844     0.023386      0.30411      0.00576
+L5_IT          COVAR   13995       1.9385     0.045206      0.41446   1.4686e-06
+L5/6_NP        COVAR   13995      0.60233     0.021727      0.26825     0.012379
+L6_CT          COVAR   13995       1.1996     0.032839      0.34403   0.00024513
+L6_IT          COVAR   13995       2.5611     0.057197      0.42817   1.1334e-09
+L6_IT_Car3     COVAR   13995       1.4713     0.044267      0.32029   2.1976e-06
+L6b            COVAR   13995      0.73372     0.022344      0.31777      0.01048
+Lamp5          COVAR   13995         1.95     0.051415       0.3654   4.8129e-08
+Lamp5_Lhx6     COVAR   13995      0.84983     0.024071      0.33975    0.0061928
+Micro          COVAR   13995     -0.15031    -0.013458      0.10399      0.92582
+OPC            COVAR   13995     -0.29077    -0.013452      0.20787      0.91906
+Oligo          COVAR   13995     -0.28526    -0.018078      0.15071       0.9708
+PC             COVAR   13995     -0.13586   -0.0098909      0.12413      0.86311
+Pax6           COVAR   13995      0.74396     0.021964      0.31712    0.0094947
+Pvalb          COVAR   13995       1.8128     0.044162      0.39515   2.2622e-06
+SMC            COVAR   13995    -0.078651   -0.0066717      0.10331      0.77675
+Sncg           COVAR   13995       1.1389      0.03285      0.33228   0.00030537
+Sst            COVAR   13995       1.9514     0.047293      0.39396   3.6918e-07
+Sst_Chodl      COVAR   13995       0.3074      0.01598       0.1701     0.035377
+VLMC           COVAR   13995     -0.52577    -0.043692      0.11556            1
+Vip            COVAR   13995      0.91118     0.025458      0.34923    0.0045439

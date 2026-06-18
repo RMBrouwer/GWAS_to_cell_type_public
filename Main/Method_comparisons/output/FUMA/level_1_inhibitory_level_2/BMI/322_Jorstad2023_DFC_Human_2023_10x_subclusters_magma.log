@@ -1,0 +1,40 @@
+Welcome to MAGMA v1.10 (linux)
+Using flags:
+	--gene-results /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/BMI_protein_coding_ensemble_magma.genes.raw
+	--gene-covar /projects/0/vusr0455/benchmark/all_methods/Processed_scRNA/data/magma/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_inhibitory_level_2/means_cell_log_counts_pM.tsv
+	--model condition-hide=Average direction=greater
+	--out /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/FUMA_celltype_out/level_1_inhibitory_level_2/BMI/322_Jorstad2023_DFC_Human_2023_10x_subclusters_magma
+
+Start time is 22:51:46, Tuesday 19 Aug 2025
+
+Reading file /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/BMI_protein_coding_ensemble_magma.genes.raw... 
+	17606 genes read from file
+Loading gene-level covariates...
+Reading file /projects/0/vusr0455/benchmark/all_methods/Processed_scRNA/data/magma/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_inhibitory_level_2/means_cell_log_counts_pM.tsv... 
+	detected 12 variables in file (using all)
+	found 12 valid gene covariates, for 15744 genes defined in genotype data
+Processing missing values...
+	found 1862 genes not present in all input files: removing these from analysis
+	15744 genes remaining in analysis
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 12 gene covariates
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), one-sided, positive (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	conditioning on input variables (no output):
+		Average (covar)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 11)
+	writing results to file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/FUMA_celltype_out/level_1_inhibitory_level_2/BMI/322_Jorstad2023_DFC_Human_2023_10x_subclusters_magma.gsa.out
+
+End time is 22:51:56, Tuesday 19 Aug 2025 (elapsed: 00:00:10)

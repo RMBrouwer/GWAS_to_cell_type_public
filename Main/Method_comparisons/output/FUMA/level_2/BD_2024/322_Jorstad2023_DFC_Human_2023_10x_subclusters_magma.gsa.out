@@ -1,0 +1,30 @@
+# MEAN_SAMPLE_SIZE = 15237
+# TOTAL_GENES = 16555
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+Lamp5          COVAR   16555     0.021873     0.047291     0.013335     0.050483
+Pax6           COVAR   16555     0.028352     0.061694     0.014384     0.024371
+Sncg           COVAR   16555    0.0091666     0.018728     0.013906       0.2549
+Vip            COVAR   16555     0.011795     0.023981      0.01527      0.21995
+Lamp5_Lhx6     COVAR   16555    0.0098572     0.021895     0.012527      0.21568
+L5_ET          COVAR   16555    -0.016685    -0.040725     0.011482       0.9269
+L5_6_NP        COVAR   16555    0.0059922     0.013733     0.012104      0.31028
+L6_CT          COVAR   16555     0.010783     0.024941     0.013404      0.21058
+L6b            COVAR   16555    -0.010722    -0.025665     0.012821      0.79849
+Astro          COVAR   16555   -0.0041605   -0.0064283    0.0084782      0.68819
+Endo           COVAR   16555    -0.019695    -0.027129    0.0084337      0.99023
+VLMC           COVAR   16555    -0.004478    -0.005363     0.010154       0.6704
+Oligo          COVAR   16555    -0.018869    -0.025418    0.0090784      0.98116
+Micro_PVM      COVAR   16555    -0.015728    -0.017541     0.010305      0.93651
+OPC            COVAR   16555    -0.004902   -0.0077162     0.010074      0.68673
+L2_3_IT        COVAR   16555     0.018305     0.043313     0.013904     0.094003
+L4_IT          COVAR   16555   -0.0037607   -0.0084393     0.014513      0.60223
+L5_IT          COVAR   16555    -0.010551    -0.025014     0.014622      0.76472
+L6_IT          COVAR   16555     0.027454     0.066518     0.013112     0.018148
+L6_IT_Car3     COVAR   16555     0.032635       0.0762     0.011672    0.0025901
+Chandelier     COVAR   16555   -0.0066129    -0.013951     0.011748      0.71325
+Sst            COVAR   16555     0.026291     0.054055      0.01576     0.047648
+Pvalb          COVAR   16555     0.006002     0.013387     0.013067        0.323
+Sst_Chodl      COVAR   16555    -0.011648    -0.026113     0.012751      0.81952

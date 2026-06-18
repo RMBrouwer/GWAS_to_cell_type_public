@@ -1,0 +1,38 @@
+Welcome to MAGMA v1.10 (linux)
+Using flags:
+	--gene-results /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/AD_protein_coding_ensemble_magma.genes.raw
+	--gene-covar /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/CMC_subset_5.level_1_spec_ewce_linear.tsv
+	--model direction=greater
+	--out /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/spec_linear/CMC_subset_5/level_1/AD_spec_linear_magma
+
+Start time is 11:50:41, Friday 20 Jun 2025
+
+Reading file /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/AD_protein_coding_ensemble_magma.genes.raw... 
+	19131 genes read from file
+Loading gene-level covariates...
+Reading file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/CMC_subset_5.level_1_spec_ewce_linear.tsv... 
+	detected 27 variables in file (using all)
+	found 27 valid gene covariates, for 11800 genes defined in genotype data
+Processing missing values...
+	found 7331 genes not present in all input files: removing these from analysis
+	11800 genes remaining in analysis
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 27 gene covariates
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), one-sided, positive (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 27)
+	writing results to file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/spec_linear/CMC_subset_5/level_1/AD_spec_linear_magma.gsa.out
+
+End time is 11:50:46, Friday 20 Jun 2025 (elapsed: 00:00:05)

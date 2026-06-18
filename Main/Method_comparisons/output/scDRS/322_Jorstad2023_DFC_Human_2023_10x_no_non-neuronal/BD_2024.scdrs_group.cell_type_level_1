@@ -1,0 +1,3 @@
+group	n_cell	n_ctrl	assoc_mcp	assoc_mcz	hetero_mcp	hetero_mcz	n_fdr_0.05	n_fdr_0.1	n_fdr_0.2
+excitatory	63364.0	2500.0	0.025189923	2.1650898	0.00039984006	5.6701226	1.0	53.0	296.0
+inhibitory	36397.0	2500.0	0.019992003	2.2837796	0.07756897	1.5278546	0.0	19.0	159.0

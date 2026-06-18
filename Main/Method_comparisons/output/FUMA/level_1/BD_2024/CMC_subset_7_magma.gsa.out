@@ -1,0 +1,32 @@
+# TOTAL_GENES = 16221
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+L6_IT          COVAR   16221     0.042588     0.073185     0.018006    0.0090139
+L2_3_IT        COVAR   16221     0.040012     0.073557     0.015803    0.0056777
+L6_IT_Car3     COVAR   16221     0.021914      0.04538     0.010966     0.022844
+L5_IT          COVAR   16221     0.028878        0.051     0.016869     0.043474
+L4_IT          COVAR   16221     0.026244     0.044971     0.015542     0.045654
+Pvalb          COVAR   16221     0.044294     0.067617      0.01699    0.0045708
+L6b            COVAR   16221     0.020482     0.041967     0.013623     0.066363
+Vip            COVAR   16221     0.054957     0.086819     0.017683   0.00094385
+Chandelier     COVAR   16221   -0.0032466   -0.0054919     0.012005      0.60659
+L5_6_NP        COVAR   16221     0.022725     0.042489     0.012438     0.033852
+Pax6           COVAR   16221     0.026126     0.050286     0.012047     0.015061
+OPC            COVAR   16221   -0.0095697    -0.011716     0.012564      0.77686
+Oligo          COVAR   16221    -0.024698    -0.027673     0.010281      0.99185
+L6_CT          COVAR   16221     0.015148     0.025848     0.014824      0.15344
+Sst_Chodl      COVAR   16221    -0.007403    -0.016172    0.0075789      0.83566
+Sncg           COVAR   16221     0.035678      0.05669     0.016031     0.013027
+Lamp5_Lhx6     COVAR   16221     0.010246     0.017763     0.013464      0.22332
+Sst            COVAR   16221     0.044117     0.064664     0.018138    0.0075081
+Lamp5          COVAR   16221     0.039884     0.068976     0.014426    0.0028512
+Astro          COVAR   16221    -0.013789    -0.016561     0.010675      0.90177
+PC             COVAR   16221    -0.031255    -0.025615     0.013108      0.99144
+Endo           COVAR   16221    -0.027129    -0.025924     0.010022       0.9966
+Micro          COVAR   16221    -0.026959    -0.027305     0.010371      0.99533
+VLMC           COVAR   16221     -0.06345    -0.068596     0.011246            1
+L5_ET          COVAR   16221    0.0082284     0.015438       0.0104      0.21442
+SMC            COVAR   16221    -0.017431    -0.018842    0.0085406      0.97936
+Immune         COVAR   16221     -0.02081    -0.020592     0.010391      0.97738

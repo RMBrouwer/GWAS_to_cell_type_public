@@ -1,0 +1,3 @@
+V1	V2	V3	V4	V5	V6	V7	V8	V9	V10	V11	V12	V13	V14
+CAD	322_Jorstad2023_DFC_Human_2023_10x_no_excitatory	inhibitory	0	0	409	0	0	0	0	0	0	0	0
+CAD	322_Jorstad2023_DFC_Human_2023_10x_no_excitatory	non.neuronal	0	0	496	0	0	0	0	0	0	0	0

@@ -1,0 +1,40 @@
+Welcome to MAGMA v1.10 (linux)
+Using flags:
+	--bfile //projects/0/vusr0455/reference_data/magma_1.10//g1000_eur synonyms=//projects/0/vusr0455/reference_data/magma_1.10//g1000_eur.synonyms
+	--pval /projects/0/vusr0455/sumstats/input_GWAS/BD_2024_reformatted pval=P snp-id=SNP ncol=total_N
+	--gene-model multi
+	--gene-annot /projects/0/vusr0455/sumstats/magma_gene/gene_locations/protein_coding_ensemble.genes.annot
+	--out protein_coding_ensemble/BD_2024_protein_coding_ensemble_magma
+
+Start time is 16:34:19, Tuesday 26 Nov 2024
+
+Loading PLINK-format data...
+Reading file //projects/0/vusr0455/reference_data/magma_1.10//g1000_eur.fam... 503 individuals read
+Reading file //projects/0/vusr0455/reference_data/magma_1.10//g1000_eur.bim... 22665064 SNPs read
+Preparing file //projects/0/vusr0455/reference_data/magma_1.10//g1000_eur.bed... 
+
+Reading SNP synonyms from file //projects/0/vusr0455/reference_data/magma_1.10//g1000_eur.synonyms
+	read 6016767 mapped synonyms from file, mapping to 3921040 SNPs in the data
+	WARNING: detected 133 synonymous SNP pairs in the data
+	         skipped all synonym entries involved, synonymous SNPs are kept in analysis
+	         writing list of detected synonyms in data to supplementary log file
+Reading SNP p-values from file /projects/0/vusr0455/sumstats/input_GWAS/BD_2024_reformatted... 
+	detected 19 variables in file
+	using variable: SNP (SNP id)
+	using variable: P (p-value)
+	using variable: total_N (sample size; discarding SNPs with N < 50)
+	read 6939127 lines from file, containing valid SNP p-values for 6881289 SNPs in data (99.17% of lines, 30.36% of SNPs in data)
+Loading gene annotation from file /projects/0/vusr0455/sumstats/magma_gene/gene_locations/protein_coding_ensemble.genes.annot... 
+	20078 gene definitions read from file
+	found 18757 genes containing valid SNPs in genotype data
+
+
+Starting gene analysis... 
+	using multi-model containing:
+		SNPwise-mean
+		SNPwise-top
+	writing gene analysis results to file protein_coding_ensemble/BD_2024_protein_coding_ensemble_magma.genes.out
+	writing intermediate output to file protein_coding_ensemble/BD_2024_protein_coding_ensemble_magma.genes.raw
+
+
+End time is 20:47:43, Tuesday 26 Nov 2024 (elapsed: 04:13:24)

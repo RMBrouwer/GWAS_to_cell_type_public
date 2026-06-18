@@ -1,0 +1,27 @@
+{
+   "config_name" : "config_scDRS_resolution_LOO1.json",
+   "magmadir": "/projects/0/vusr0455/sumstats/magma_gene/",
+   "scDRS_home": "/home/brouwer2/single_cell_methods/scDRS",
+   "tempdir": "/projects/0/vusr0455/benchmark/all_methods/scDRS/scDRS_temp",
+   "results_dir": "/projects/0/vusr0455/benchmark/all_methods/scDRS/scDRS_out",
+   "conversion": "/projects/0/vusr0480/Preprocessing_scRNA/code/conversion_files/gene_names_human.txt",
+   "scrnas": [  
+      "322_Jorstad2023_DFC_Human_2023_10x_subclusters", 
+      "322_Jorstad2023_DFC_Human_2023_10x_no_excitatory",
+      "322_Jorstad2023_DFC_Human_2023_10x_no_inhibitory",
+      "322_Jorstad2023_DFC_Human_2023_10x_no_non-neuronal" ],
+   "scRNA_input_dir" : "/projects/0/vusr0455/benchmark/LOO_input",
+   "levels" : ["level_1"],
+   "GWAS_input": [
+      "AD",
+      "BMI",
+      "CAD",
+      "BD_2024"] 
+#      "AD_no_APOE"
+}
+
+
+
+
+
+

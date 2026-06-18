@@ -1,0 +1,32 @@
+{
+   "config_name": "config_scGWAS.json",
+   "scRNA_input_dir": "/projects/0/vusr0455/benchmark/all_methods/Preprocessed_scRNA/",
+   "magmadir": "/projects/0/vusr0455/sumstats/magma_gene/",
+   "scGWAS_data" : "/projects/0/vusr0455/benchmark/all_methods/scGWAS",
+   "scGWAS_home": "/home/brouwer2/single_cell_methods/scGWAS",
+   "reference_data": "/projects/0/vusr0455/reference_data/scGWAS",
+   "tempdir": "/projects/0/vusr0455/benchmark/all_methods/scGWAS/scGWAS_temp",
+   "levels": ["level_1"],
+   "results_dir": "/projects/0/vusr0455/benchmark/all_methods/scGWAS/scGWAS_out",
+   "conversion": "/projects/0/vusr0480/Preprocessing_scRNA/code/conversion_files/gene_names_human.txt",
+   "chrs": ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22"],
+   "input_scRNA": [
+       "CMC_subset_21",
+       "CMC_subset_22",
+       "CMC_subset_23",
+       "CMC_subset_24",
+       "CMC_subset_25"
+   ],
+   "GWAS_input": [
+      "AD",
+      "BMI",
+      "CAD",
+      "BD_2024"
+   ]    
+}
+
+
+
+
+
+

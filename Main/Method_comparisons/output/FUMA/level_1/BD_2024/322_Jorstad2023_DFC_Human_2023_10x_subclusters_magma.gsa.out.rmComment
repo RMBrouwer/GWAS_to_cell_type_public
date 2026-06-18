@@ -1,0 +1,4 @@
+VARIABLE          TYPE  NGENES         BETA     BETA_STD           SE            P
+inhibitory       COVAR   16555     0.035663     0.073365     0.019932     0.036801
+excitatory       COVAR   16555     0.018787     0.043678      0.01566      0.11514
+non-neuronal     COVAR   16555    -0.037563     -0.04705     0.014224      0.99586

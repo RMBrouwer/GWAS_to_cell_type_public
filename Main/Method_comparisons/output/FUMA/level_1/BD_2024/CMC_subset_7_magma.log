@@ -1,0 +1,40 @@
+Welcome to MAGMA v1.10 (linux)
+Using flags:
+	--gene-results /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/BD_2024_protein_coding_ensemble_magma.genes.raw
+	--gene-covar /projects/0/vusr0455/benchmark/all_methods/Processed_scRNA/data/magma/CMC_subset_7/level_1/means_cell_log_counts_pM.tsv
+	--model condition-hide=Average direction=greater
+	--out /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/FUMA_celltype_out/level_1/BD_2024/CMC_subset_7_magma
+
+Start time is 09:37:24, Friday 20 Jun 2025
+
+Reading file /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/BD_2024_protein_coding_ensemble_magma.genes.raw... 
+	18757 genes read from file
+Loading gene-level covariates...
+Reading file /projects/0/vusr0455/benchmark/all_methods/Processed_scRNA/data/magma/CMC_subset_7/level_1/means_cell_log_counts_pM.tsv... 
+	detected 28 variables in file (using all)
+	found 28 valid gene covariates, for 16221 genes defined in genotype data
+Processing missing values...
+	found 2536 genes not present in all input files: removing these from analysis
+	16221 genes remaining in analysis
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 28 gene covariates
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), one-sided, positive (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	conditioning on input variables (no output):
+		Average (covar)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 27)
+	writing results to file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/FUMA_celltype_out/level_1/BD_2024/CMC_subset_7_magma.gsa.out
+
+End time is 09:37:35, Friday 20 Jun 2025 (elapsed: 00:00:11)

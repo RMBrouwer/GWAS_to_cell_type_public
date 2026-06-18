@@ -1,0 +1,15 @@
+# TOTAL_GENES = 17606
+# TEST_DIRECTION = one-sided, positive (set), two-sided (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE          TYPE  NGENES         BETA     BETA_STD           SE            P
+inhibitory         SET    1357     0.021999    0.0058675     0.044181      0.30927
+non-neuronal       SET    1379     -0.10245    -0.027528     0.043601       0.9906
+L2_3_IT            SET    1432    -0.037952    -0.010374     0.043382      0.80916
+L4_IT              SET    1389     0.083229     0.022437     0.043474     0.027788
+L5_ET              SET    1425    -0.030217   -0.0082417     0.042823      0.75979
+L5_IT              SET    1406     0.081311     0.022042     0.043954     0.032174
+L5_6_NP            SET    1404    -0.023494   -0.0063648     0.043375      0.70597
+L6_CT              SET    1415     0.064419     0.017514      0.04353     0.069463
+L6_IT              SET    1428      0.10548     0.028796     0.043176    0.0072887
+L6_IT_Car3         SET    1400   0.00069174   0.00018715     0.042772      0.49355
+L6b                SET    1419     0.038047     0.010357      0.04353      0.19106

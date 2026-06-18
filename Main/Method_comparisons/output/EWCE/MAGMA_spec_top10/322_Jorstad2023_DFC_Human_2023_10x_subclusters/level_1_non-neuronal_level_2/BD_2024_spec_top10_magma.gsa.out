@@ -1,0 +1,13 @@
+# MEAN_SAMPLE_SIZE = 106221
+# TOTAL_GENES = 18757
+# TEST_DIRECTION = one-sided, positive (set), two-sided (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+excitatory       SET    1526     0.028205    0.0077109     0.028818      0.16387
+inhibitory       SET    1491     0.056827     0.015372     0.028652     0.023672
+Astro            SET    1471    -0.033643   -0.0090447     0.028052      0.88478
+Endo             SET    1313    -0.076408    -0.019496     0.029671      0.99499
+Micro_PVM        SET    1425    -0.034237   -0.0090713     0.028716      0.88341
+OPC              SET    1447    -0.031112   -0.0083014     0.029144      0.85712
+Oligo            SET    1489    -0.030572    -0.008265     0.027936       0.8631
+VLMC             SET    1227    -0.016866   -0.0041702     0.030189       0.7118

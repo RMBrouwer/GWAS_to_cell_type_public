@@ -1,0 +1,2 @@
+inhibitory 0.71563446738146
+non.neuronal 0.28436553261854

@@ -1,0 +1,23 @@
+# TOTAL_GENES = 15676
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE             TYPE  NGENES         BETA     BETA_STD           SE            P
+Astrocyte           COVAR   15676     0.076429     0.006412      0.13454      0.28499
+Endothelial         COVAR   15676      0.37842     0.045532     0.092942    2.346e-05
+IT                  COVAR   15676       -1.296    -0.038956      0.38405      0.99963
+L4_IT               COVAR   15676     -0.80574    -0.028141      0.32627      0.99323
+L5_ET               COVAR   15676      -1.5224    -0.058552      0.30399            1
+L5/6_IT_Car3        COVAR   15676     -0.77059    -0.029065      0.30413      0.99435
+L5/6_NP             COVAR   15676      -1.0863    -0.043627      0.28602      0.99993
+L6_CT               COVAR   15676      -1.3958    -0.042249      0.38281      0.99987
+L6b                 COVAR   15676      -1.2995    -0.046395      0.32701      0.99996
+LAMP5               COVAR   15676      -0.3786    -0.013299      0.32801      0.87579
+Microglia           COVAR   15676     0.071752    0.0099253     0.083562      0.19527
+OPC                 COVAR   15676     -0.25231    -0.013362      0.21673      0.87782
+Oligodendrocyte     COVAR   15676    -0.026696   -0.0020766      0.14567       0.5727
+PAX6                COVAR   15676     -0.29649    -0.010916      0.30711      0.83282
+PVALB               COVAR   15676     -0.73575    -0.024409      0.34707      0.98298
+Pericyte            COVAR   15676      0.49261     0.050039      0.10628   1.7992e-06
+SST                 COVAR   15676     -0.21107   -0.0069129      0.35159      0.72585
+VIP                 COVAR   15676      -0.5914    -0.020988      0.32084      0.96734
+VLMC                COVAR   15676      0.23115     0.024523      0.10111     0.011127

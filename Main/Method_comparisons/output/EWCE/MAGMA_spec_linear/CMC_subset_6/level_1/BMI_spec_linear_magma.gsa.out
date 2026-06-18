@@ -1,0 +1,30 @@
+# TOTAL_GENES = 10680
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+Astro          COVAR   10680     0.014786    0.0011617      0.21486      0.47257
+Chandelier     COVAR   10680       1.1319      0.04915      0.37165    0.0011634
+Endo           COVAR   10680     -0.23268    -0.024841      0.15067      0.93873
+Immune         COVAR   10680     -0.37212    -0.039231      0.15287      0.99253
+L2/3_IT        COVAR   10680       1.8867     0.052655      0.61461    0.0010742
+L4_IT          COVAR   10680        1.547     0.051694      0.50429    0.0010812
+L5_ET          COVAR   10680      0.84004     0.036247      0.36878     0.011378
+L5_IT          COVAR   10680       2.7541     0.075708      0.61088   3.3006e-06
+L5/6_NP        COVAR   10680      0.44122      0.01977      0.36669      0.11445
+L6_CT          COVAR   10680       1.2395      0.04137      0.49456    0.0061081
+L6_IT          COVAR   10680       1.5789     0.045595       0.5755    0.0030436
+L6_IT_Car3     COVAR   10680       1.0869     0.043796       0.4146    0.0043811
+L6b            COVAR   10680       1.0565     0.041439      0.41332     0.005299
+Lamp5          COVAR   10680        1.899     0.062949       0.5056   8.6825e-05
+Lamp5_Lhx6     COVAR   10680      0.99815     0.038418      0.42644    0.0096343
+Micro          COVAR   10680     -0.43585    -0.052183      0.13518      0.99937
+OPC            COVAR   10680     0.047136    0.0030796      0.25539      0.42679
+Oligo          COVAR   10680    -0.083611   -0.0067093      0.20832      0.65592
+PC             COVAR   10680     0.062536    0.0063549       0.1529      0.34127
+Pax6           COVAR   10680      0.68534     0.027413      0.41022     0.047408
+Pvalb          COVAR   10680       1.5958     0.046323      0.57691    0.0028413
+SMC            COVAR   10680      0.21332     0.019778      0.16989      0.10463
+Sncg           COVAR   10680       1.1018     0.041573      0.43747    0.0058989
+Sst            COVAR   10680      0.72015     0.026778      0.44043     0.051029
+VLMC           COVAR   10680     -0.45652    -0.048818      0.15756      0.99811
+Vip            COVAR   10680       1.7358     0.056766      0.51703   0.00039493

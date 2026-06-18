@@ -1,0 +1,3 @@
+VARIABLE          TYPE  NGENES         BETA     BETA_STD           SE            P
+inhibitory         SET    1116      0.06486     0.015343     0.033958     0.028076
+non-neuronal       SET    1141     -0.11335    -0.027093     0.032664      0.99974

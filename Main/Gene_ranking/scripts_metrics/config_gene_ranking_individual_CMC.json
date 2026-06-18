@@ -1,0 +1,23 @@
+{
+    "magma_executable": "/home/brouwer2/sources/magma_1.10/magma",
+    "ldsc_path": "/home/brouwer2/sources/ldsc",
+    "reference_data": "/projects/0/vusr0455/reference_data/ldsc-seg",
+    "magma_dir": "/projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble",
+    "scrnas": [
+      "CMC_subset_1",
+      "CMC_subset_2",
+      "CMC_subset_3",
+      "CMC_subset_4",
+      "CMC_subset_5",
+      "CMC_subset_6",
+      "CMC_subset_7",
+      "CMC_subset_8",
+      "CMC_subset_9",
+      "CMC_subset_10"
+   ],
+    "input": "/projects/0/vusr0455/benchmark/individual/subsets",
+    "gene_ranking": "/projects/0/vusr0455/benchmark/gene_ranking", 
+    "levels": ["level_1"],
+    "scriptdir":"/projects/0/vusr0455/benchmark/scriptdir/gene_ranking_scripts",
+    "chrs": ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22"]
+}

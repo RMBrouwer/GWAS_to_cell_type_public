@@ -1,0 +1,32 @@
+# MEAN_SAMPLE_SIZE = 2479
+# TOTAL_GENES = 16426
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+L2_3_IT        COVAR   16426    -0.010382    -0.019032     0.015018      0.75532
+L6_IT          COVAR   16426    -0.029141    -0.048206     0.018224      0.94508
+L5_IT          COVAR   16426    -0.038173     -0.06735      0.01651      0.98961
+L4_IT          COVAR   16426    -0.016589    -0.026677     0.016064      0.84912
+L6_IT_Car3     COVAR   16426   -0.0058928    -0.011175     0.011302      0.69894
+Pvalb          COVAR   16426    -0.019848    -0.031556     0.015737      0.89637
+Pax6           COVAR   16426    -0.034384    -0.061704     0.012774      0.99644
+L6_CT          COVAR   16426    0.0048076    0.0083577     0.013935      0.36505
+Sst            COVAR   16426     -0.00228   -0.0032744     0.017787        0.551
+L5_6_NP        COVAR   16426    -0.034292    -0.061746     0.012643      0.99666
+Vip            COVAR   16426    -0.029537    -0.047264      0.01693      0.95947
+Astro          COVAR   16426     0.030106     0.035864     0.010306     0.001745
+L6b            COVAR   16426    -0.014858    -0.030357     0.012573      0.88133
+Lamp5_Lhx6     COVAR   16426    0.0023061    0.0035381     0.014766      0.43795
+Lamp5          COVAR   16426    -0.023817    -0.040302     0.014325       0.9518
+Oligo          COVAR   16426     0.018923     0.018122     0.011692     0.052781
+OPC            COVAR   16426    0.0061236    0.0076052     0.012336      0.30981
+Sncg           COVAR   16426     -0.03167    -0.050089      0.01537      0.98032
+L5_ET          COVAR   16426   -0.0071642    -0.016212    0.0083761      0.80381
+Sst_Chodl      COVAR   16426     0.001368    0.0039439    0.0036645      0.35446
+Chandelier     COVAR   16426    -0.017335    -0.030864      0.01162      0.93212
+PC             COVAR   16426    0.0037718    0.0032087     0.011717      0.37377
+VLMC           COVAR   16426    0.0046813    0.0045338     0.010628       0.3298
+Micro          COVAR   16426     0.057098     0.044599     0.013072   6.3079e-06
+Endo           COVAR   16426     0.032458     0.029222     0.011346    0.0021165
+Immune         COVAR   16426     0.026999     0.027795    0.0087536    0.0010218

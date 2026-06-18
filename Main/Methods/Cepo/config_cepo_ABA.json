@@ -1,0 +1,21 @@
+{  
+   "scRNA_input_dir": "/projects/0/vusr0455/benchmark/all_methods/Preprocessed_scRNA/",
+   "ldsc_path": "/home/brouwer2/sources/conda_envs/CELLECT/ldsc/",
+   "reference_data": "/projects/0/vusr0455/reference_data",
+   "chrs": ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22"],
+   "cepo_out": "/projects/0/vusr0455/benchmark/all_methods/cepo/cepo_out",
+   "scriptdir": "/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/helper_scripts",
+   "levels": [ "level_2" ],
+   "input_scRNA": [
+      "1_Allen_MCA_Human_2019"
+   ],
+   "GWAS_input_dir": "/projects/0/vusr0455/sumstats/munged_sumstats",
+   "GWAS_input": [
+   "BMI",
+   "AD",
+   "CAD",
+   "BD_2024",
+   "AD_no_APOE"
+   ]      
+}
+

@@ -1,0 +1,28 @@
+{
+   "config_name" : "config_scDRS.json",
+   "scRNA_input_dir": "/projects/0/vusr0455/benchmark/all_methods/Preprocessed_scRNA",
+   "magmadir": "/projects/0/vusr0455/sumstats/magma_gene/",
+   "scDRS_home": "/home/brouwer2/single_cell_methods/scDRS",
+   "tempdir": "/projects/0/vusr0455/benchmark/all_methods/scDRS/scDRS_temp",
+   "results_dir": "/projects/0/vusr0455/benchmark/all_methods/scDRS/scDRS_out",
+   "conversion": "/projects/0/vusr0480/Preprocessing_scRNA/code/conversion_files/gene_names_human.txt",
+   "levels": ["level_1"],
+   "scrnas": [ 
+   "CMC_subset_21",
+   "CMC_subset_22",
+   "CMC_subset_23",
+   "CMC_subset_24",
+   "CMC_subset_25"],
+   "GWAS_input": [
+      "AD",
+      "BMI",
+      "CAD",
+      "BD_2024"] 
+#      "AD_no_APOE"
+}
+
+
+
+
+
+

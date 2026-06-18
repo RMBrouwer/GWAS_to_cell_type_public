@@ -1,0 +1,25 @@
+# MEAN_SAMPLE_SIZE = 9483
+# TOTAL_GENES = 17816
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE             TYPE  NGENES         BETA     BETA_STD           SE            P
+VIP                 COVAR   17816    -0.051015    -0.095669     0.018195      0.99747
+LAMP5               COVAR   17816    -0.054666     -0.10854     0.015611      0.99977
+IT                  COVAR   17816    -0.093812     -0.20499     0.018167            1
+PAX6                COVAR   17816    -0.059597     -0.12075     0.015002      0.99996
+Oligodendrocyte     COVAR   17816     0.026667     0.037772     0.010742    0.0065293
+Astrocyte           COVAR   17816     0.031354     0.050106     0.010071   0.00092624
+L5_6_IT_Car3        COVAR   17816    -0.044995    -0.099513     0.013663       0.9995
+L5_6_NP             COVAR   17816    -0.066742     -0.14387     0.014791            1
+SST                 COVAR   17816    -0.039372    -0.075175     0.017842      0.98632
+L6_CT               COVAR   17816    -0.071855     -0.16225     0.015783            1
+OPC                 COVAR   17816     0.020511     0.030308     0.012949     0.056606
+PVALB               COVAR   17816     -0.04229    -0.088954     0.015398      0.99698
+L6b                 COVAR   17816    -0.076721     -0.17423     0.014751            1
+Microglia           COVAR   17816     0.062357     0.069593     0.012203   1.6274e-07
+L5_ET               COVAR   17816    -0.086001     -0.20327      0.01331            1
+Pericyte            COVAR   17816     0.095196      0.10702     0.012265    4.418e-15
+Endothelial         COVAR   17816     0.089869      0.11056     0.011224   6.2417e-16
+L4_IT               COVAR   17816    -0.071877     -0.14858     0.016398      0.99999
+VLMC                COVAR   17816      0.05804     0.086437    0.0089925   5.5813e-11

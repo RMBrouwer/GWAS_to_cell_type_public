@@ -1,0 +1,16 @@
+# MEAN_SAMPLE_SIZE = 112270
+# TOTAL_GENES = 14916
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE          TYPE  NGENES         BETA     BETA_STD           SE            P
+excitatory       COVAR   14916     -0.60251    -0.041368      0.17765      0.99965
+non-neuronal     COVAR   14916      0.14302     0.024572     0.069001     0.019111
+Chandelier       COVAR   14916      0.32408     0.014907      0.25727       0.1039
+Lamp5            COVAR   14916   -0.0024495  -9.7322e-05      0.30174      0.50324
+Lamp5_Lhx6       COVAR   14916      0.19759    0.0084699      0.28365      0.24304
+Pax6             COVAR   14916     -0.23249   -0.0096699       0.2869      0.79112
+Pvalb            COVAR   14916     -0.16498   -0.0068725      0.28674      0.71747
+Sncg             COVAR   14916     -0.22696   -0.0096467      0.28158      0.78988
+Sst              COVAR   14916      0.16839     0.006061      0.33502      0.30762
+Sst_Chodl        COVAR   14916     -0.13466   -0.0076711      0.20704      0.74229
+Vip              COVAR   14916    -0.084082   -0.0037567      0.26834      0.62299

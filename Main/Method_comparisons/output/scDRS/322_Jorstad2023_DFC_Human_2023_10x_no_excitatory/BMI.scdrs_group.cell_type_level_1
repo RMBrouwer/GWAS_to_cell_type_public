@@ -1,0 +1,3 @@
+group	n_cell	n_ctrl	assoc_mcp	assoc_mcz	hetero_mcp	hetero_mcz	n_fdr_0.05	n_fdr_0.1	n_fdr_0.2
+inhibitory	36397.0	2500.0	0.0039984006	3.6861436	0.007596961	2.9808407	0.0	3.0	67.0
+non-neuronal	13570.0	2500.0	0.10155938	1.2634275	0.041183528	2.071582	0.0	0.0	8.0

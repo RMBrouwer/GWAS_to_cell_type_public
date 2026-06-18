@@ -1,0 +1,40 @@
+Welcome to MAGMA v1.10 (linux)
+Using flags:
+	--gene-results /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/AD_no_APOE_protein_coding_ensemble_magma.genes.raw
+	--gene-covar /projects/0/vusr0455/benchmark/all_methods/Processed_scRNA/data/magma/1_Allen_MCA_Human_2019/level_2/means_cell_log_counts_pM.tsv
+	--model condition-hide=Average direction=greater
+	--out /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/FUMA_celltype_out/level_2/AD_no_APOE/1_Allen_MCA_Human_2019_magma
+
+Start time is 10:14:44, Tuesday 11 Feb 2025
+
+Reading file /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/AD_no_APOE_protein_coding_ensemble_magma.genes.raw... 
+	19128 genes read from file
+Loading gene-level covariates...
+Reading file /projects/0/vusr0455/benchmark/all_methods/Processed_scRNA/data/magma/1_Allen_MCA_Human_2019/level_2/means_cell_log_counts_pM.tsv... 
+	detected 20 variables in file (using all)
+	found 20 valid gene covariates, for 17774 genes defined in genotype data
+Processing missing values...
+	found 1354 genes not present in all input files: removing these from analysis
+	17774 genes remaining in analysis
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 20 gene covariates
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), one-sided, positive (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	conditioning on input variables (no output):
+		Average (covar)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 19)
+	writing results to file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/FUMA_celltype_out/level_2/AD_no_APOE/1_Allen_MCA_Human_2019_magma.gsa.out
+
+End time is 10:15:00, Tuesday 11 Feb 2025 (elapsed: 00:00:16)

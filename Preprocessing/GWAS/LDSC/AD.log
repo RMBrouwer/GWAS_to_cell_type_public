@@ -1,0 +1,50 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 1.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./munge_sumstats.py \
+--signed-sumstats z,0 \
+--out AD \
+--merge-alleles /project/prjsbrouwer2/sumstats/munged_sumstats/w_hm3.snplist \
+--a1 testedAllele \
+--a2 otherAllele \
+--sumstats /project/prjsbrouwer2/sumstats/input_GWAS/AD_reformatted 
+
+Interpreting column names as follows:
+testedAllele:	Allele 1, interpreted as ref allele for signed sumstat.
+SNP:	Variant ID (e.g., rs number)
+N:	Sample size
+p:	p-Value
+otherAllele:	Allele 2, interpreted as non-ref allele for signed sumstat.
+z:	Directional summary statistic as specified by --signed-sumstats.
+
+Reading list of SNPs for allele merge from /project/prjsbrouwer2/sumstats/munged_sumstats/w_hm3.snplist
+Read 1217311 SNPs for allele merge.
+Reading sumstats from /project/prjsbrouwer2/sumstats/input_GWAS/AD_reformatted into memory 5000000 SNPs at a time.
+WARNING: 5 SNPs had P outside of (0,1]. The P column may be mislabeled.
+Read 11421849 SNPs from --sumstats file.
+Removed 10222995 SNPs not in --merge-alleles.
+Removed 0 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 0 SNPs with MAF <= 0.01.
+Removed 5 SNPs with out-of-bounds p-values.
+Removed 3 variants that were not SNPs or were strand-ambiguous.
+1198846 SNPs remain.
+Removed 0 SNPs with duplicated rs numbers (1198846 SNPs remain).
+Removed 63603 SNPs with N < 508526.0 (1135243 SNPs remain).
+Median value of SIGNED_SUMSTATS was 0.00700387079558, which seems sensible.
+Removed 0 SNPs whose alleles did not match --merge-alleles (1135243 SNPs remain).
+Writing summary statistics for 1217311 SNPs (1135243 with nonmissing beta) to AD.sumstats.gz.
+
+Metadata:
+Mean chi^2 = 1.178
+Lambda GC = 1.098
+Max chi^2 = 1226.904
+436 Genome-wide significant SNPs (some may have been removed by filtering).
+
+Conversion finished at Fri Apr 14 10:46:45 2023
+Total time elapsed: 1.0m:15.34s

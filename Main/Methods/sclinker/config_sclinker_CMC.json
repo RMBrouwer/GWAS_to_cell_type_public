@@ -1,0 +1,33 @@
+{  "name": "config_sclinker.json",
+   "scRNA_input_dir": "/projects/0/vusr0455/benchmark/all_methods/Preprocessed_scRNA/",
+   "GWAS_input_dir": "/projects/0/vusr0455/sumstats/munged_sumstats",
+   "sclinker_data" : "/projects/0/vusr0455/benchmark/all_methods/sclinker/",
+   "sclinker_home": "/home/brouwer2/single_cell_methods/sclinker",
+   "ldsc_path": "/home/brouwer2/sources/ldsc",
+   "Rpath": "/sw/arch/RHEL8/EB_production/2022/software/R/4.2.1-foss-2022a/bin/",
+   "reference_data": "/projects/0/vusr0455/reference_data/sclinker",
+   "chrs": ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22"],
+   "tissue": [
+      "BRN"
+   ],      
+   "levels": ["level_1"],
+   "input_scRNA": [
+       "CMC_subset_1",
+       "CMC_subset_2",
+       "CMC_subset_3",
+       "CMC_subset_4",
+       "CMC_subset_5",
+       "CMC_subset_6",
+       "CMC_subset_7",
+       "CMC_subset_8",
+       "CMC_subset_9",
+       "CMC_subset_10"
+   ],
+   "GWAS_input": [
+   "BMI",
+   "AD",
+   "CAD",
+   "BD_2024"
+   ]      
+}
+

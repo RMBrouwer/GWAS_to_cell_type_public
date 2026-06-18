@@ -1,0 +1,36 @@
+Welcome to MAGMA v1.10 (linux)
+Using flags:
+	--gene-results /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/BMI_protein_coding_ensemble_magma.genes.raw
+	--set-annot /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/CMC_subset_9/level_1/genelists/spec_ewce_top10.txt
+	--out /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/spec_top10/CMC_subset_9/level_1/BMI_spec_top10_magma
+
+Start time is 11:51:04, Friday 20 Jun 2025
+
+Reading file /projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble/BMI_protein_coding_ensemble_magma.genes.raw... 
+	17606 genes read from file
+Loading gene-set annotation...
+Reading file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/CMC_subset_9/level_1/genelists/spec_ewce_top10.txt... 
+	27 gene-set definitions read from file
+	found 27 gene sets containing genes defined in genotype data (containing a total of 8467 unique genes)
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 27 gene sets
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), two-sided (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		sample size, log(sample size)
+		inverse mac, log(inverse mac)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 27)
+	writing results to file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/spec_top10/CMC_subset_9/level_1/BMI_spec_top10_magma.gsa.out
+	writing gene information to file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/spec_top10/CMC_subset_9/level_1/BMI_spec_top10_magma.gsa.genes.out
+	writing gene analysis results per significant result (after multiple testing correction, at alpha = 0.05) to file /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/magma/spec_top10/CMC_subset_9/level_1/BMI_spec_top10_magma.gsa.sets.genes.out
+
+End time is 11:51:19, Friday 20 Jun 2025 (elapsed: 00:00:15)

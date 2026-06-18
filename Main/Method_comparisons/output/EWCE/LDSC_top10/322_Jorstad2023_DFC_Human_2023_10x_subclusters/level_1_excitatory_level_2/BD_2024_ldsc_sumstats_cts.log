@@ -1,0 +1,55 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 1.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--h2-cts /projects/0/vusr0455/sumstats/munged_sumstats/BD_2024.sumstats.gz \
+--ref-ld-chr /projects/0/vusr0455/reference_data/ldsc-seg/baselineLD_v2.1_annots/baselineLD. \
+--out /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/baselineLD_v2.1/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/BD_2024_ldsc_sumstats_cts \
+--ref-ld-chr-cts /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/ldcts/322_Jorstad2023_DFC_Human_2023_10x_subclusters.level_1_excitatory_level_2.ldcts \
+--overlap-annot  \
+--frqfile-chr /projects/0/vusr0455/reference_data/ldsc-seg/1000G_Phase3_frq/1000G.EUR.QC. \
+--w-ld-chr /projects/0/vusr0455/reference_data/ldsc-seg/1000G_Phase3_weights_hm3_no_MHC/weights.hm3_noMHC. \
+--print-coefficients  \
+--print-delete-vals  
+
+Beginning analysis at Wed Aug 20 02:05:22 2025
+Reading summary statistics from /projects/0/vusr0455/sumstats/munged_sumstats/BD_2024.sumstats.gz ...
+Read summary statistics for 1100634 SNPs.
+Reading reference panel LD Score from /projects/0/vusr0455/reference_data/ldsc-seg/baselineLD_v2.1_annots/baselineLD.[1-22] ... (ldscore_fromlist)
+Read reference panel LD Scores for 1195563 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from /projects/0/vusr0455/reference_data/ldsc-seg/1000G_Phase3_weights_hm3_no_MHC/weights.hm3_noMHC.[1-22] ... (ldscore_fromlist)
+Read regression weight LD Scores for 1187349 SNPs.
+After merging with reference panel LD, 995683 SNPs remain.
+After merging with regression SNP LD, 993203 SNPs remain.
+Removed 0 SNPs with chi^2 > 840.309 (993203 SNPs remain)
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L2_3_IT/L2_3_IT.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L4_IT/L4_IT.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L5_6_NP/L5_6_NP.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L5_ET/L5_ET.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L5_IT/L5_IT.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L6_CT/L6_CT.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L6_IT/L6_IT.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L6_IT_Car3/L6_IT_Car3.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/L6b/L6b.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/inhibitory/inhibitory.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Reading cts reference panel LD Score from /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/non-neuronal/non-neuronal.,/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/LD_annotations/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/All/All.[1-22] ... (ldscore_fromlist)
+Performing regression.
+Results printed to /projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/spec_top10/baselineLD_v2.1/322_Jorstad2023_DFC_Human_2023_10x_subclusters/level_1_excitatory_level_2/BD_2024_ldsc_sumstats_cts.cell_type_results.txt
+Analysis finished at Wed Aug 20 02:07:16 2025
+Total time elapsed: 1.0m:54.54s

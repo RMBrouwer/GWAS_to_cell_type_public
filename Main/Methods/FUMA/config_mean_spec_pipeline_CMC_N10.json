@@ -1,0 +1,35 @@
+{
+    "magma_executable": "/home/brouwer2/sources/magma_1.10/magma",
+    "ldsc_path": "/home/brouwer2/sources/ldsc",
+    "reference_data": "/projects/0/vusr0455/reference_data/ldsc-seg",
+    "magma_dir": "/projects/0/vusr0455/sumstats/magma_gene/protein_coding_ensemble",
+    "traits": [
+      "BD_2024",
+      "BMI",
+      "AD",
+      "CAD"
+#      "AD_no_APOE"
+   ]
+   ,
+    "base_dir": "/projects/0/vusr0455/benchmark/all_methods/",
+    "scrnas": [  
+    "CMC_subset_21",
+    "CMC_subset_22",
+    "CMC_subset_23",
+    "CMC_subset_24",
+    "CMC_subset_25"
+    ],
+    "scrna_dir": "/projects/0/vusr0455/benchmark/all_methods/Preprocessed_scRNA",
+    "ldsc_GWAS_input_dir": "/projects/0/vusr0455/sumstats/munged_sumstats",
+    "ldsc_path": "/home/brouwer2/sources/ldsc/",
+    "ldsc-seg_home": "/home/brouwer2/single_cell_methods/ldsc-seg",
+    "ldsc_dir": "/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out/ldsc/", 
+    "fuma_out": "/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/FUMA_celltype_out/",
+    "spec_methods": ["ewce", "cellex"],
+    "ewce_out":"/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/ewce_out",
+    "cellex_out":"/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/cellex_out",
+    "levels": ["level_1"],
+    "scriptdir":"/projects/0/vusr0455/benchmark/all_methods/mean_spec_based_methods/helper_scripts",
+    "mean_methods": [""],
+    "chrs": ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22"]
+}

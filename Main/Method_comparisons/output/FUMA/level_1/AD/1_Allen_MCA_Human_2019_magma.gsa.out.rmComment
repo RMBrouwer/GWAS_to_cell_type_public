@@ -1,0 +1,4 @@
+VARIABLE           TYPE  NGENES         BETA     BETA_STD           SE            P
+GABAergic         COVAR   17777    -0.042181    -0.080946     0.019321      0.98548
+Glutamatergic     COVAR   17777    -0.038396    -0.082946     0.015833      0.99234
+Non-neuronal      COVAR   17777     0.044074     0.055166      0.01313   0.00039507

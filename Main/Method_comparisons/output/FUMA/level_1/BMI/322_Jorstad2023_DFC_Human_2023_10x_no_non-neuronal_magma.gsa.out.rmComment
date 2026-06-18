@@ -1,0 +1,3 @@
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+inhibitory     COVAR   15744    -0.022341     -0.04649     0.033164      0.74973
+excitatory     COVAR   15744       0.0212     0.049744     0.033153      0.26127

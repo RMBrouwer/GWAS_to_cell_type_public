@@ -1,0 +1,7 @@
+run_model=node
+normalization_model=calibration
+module_score=penalty
+r_include=0.1
+r_exclude=0.05
+permutation=true
+verbose=true

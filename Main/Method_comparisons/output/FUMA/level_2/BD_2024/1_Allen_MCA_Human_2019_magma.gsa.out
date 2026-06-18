@@ -1,0 +1,25 @@
+# MEAN_SAMPLE_SIZE = 58528
+# TOTAL_GENES = 17530
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE             TYPE  NGENES         BETA     BETA_STD           SE            P
+VIP                 COVAR   17530     0.029084     0.054724     0.014975     0.026067
+LAMP5               COVAR   17530     0.030185     0.060134     0.012773     0.009065
+IT                  COVAR   17530      0.02838     0.062181     0.014718     0.026925
+PAX6                COVAR   17530      0.03328     0.067642     0.012197    0.0031843
+Oligodendrocyte     COVAR   17530    -0.023998    -0.034192     0.008597      0.99737
+Astrocyte           COVAR   17530   -0.0038396   -0.0061646     0.008127      0.68169
+L5_6_IT_Car3        COVAR   17530     0.042237     0.093677     0.011177   7.9006e-05
+L5_6_NP             COVAR   17530     0.017014     0.036787     0.012096     0.079776
+SST                 COVAR   17530     0.038952     0.074635     0.014693    0.0040166
+L6_CT               COVAR   17530     0.030548     0.069171     0.012884    0.0088765
+OPC                 COVAR   17530   -0.0017079   -0.0025386      0.01048      0.56473
+PVALB               COVAR   17530     0.016945     0.035751     0.012534     0.088206
+L6b                 COVAR   17530    0.0023681    0.0053919      0.01187      0.42094
+Microglia           COVAR   17530    -0.021713    -0.024376    0.0098409      0.98631
+L5_ET               COVAR   17530   -0.0085831     -0.02033     0.010747      0.78774
+Pericyte            COVAR   17530    -0.029224     -0.03304    0.0098439       0.9985
+Endothelial         COVAR   17530    -0.025507    -0.031561    0.0090043      0.99769
+L4_IT               COVAR   17530      0.03078     0.063828     0.013217    0.0099402
+VLMC                COVAR   17530    -0.025145    -0.037668    0.0071749      0.99977

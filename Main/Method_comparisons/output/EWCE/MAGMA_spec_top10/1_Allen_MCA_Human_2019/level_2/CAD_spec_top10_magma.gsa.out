@@ -1,0 +1,24 @@
+# MEAN_SAMPLE_SIZE = 78069
+# TOTAL_GENES = 19204
+# TEST_DIRECTION = one-sided, positive (set), two-sided (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE             TYPE  NGENES         BETA     BETA_STD           SE            P
+Astrocyte             SET    1554    -0.016603   -0.0045279     0.033794      0.68839
+Endothelial           SET    1440      0.14759     0.038872     0.035821   1.8995e-05
+IT                    SET    1575    -0.092848    -0.025477     0.034891       0.9961
+L4_IT                 SET    1559    -0.055846    -0.015253     0.033915      0.95017
+L5_ET                 SET    1534     -0.11887    -0.032226     0.035544      0.99959
+L5_6_IT_Car3          SET    1556    -0.037157    -0.010139     0.034252      0.86099
+L5_6_NP               SET    1555      -0.1405     -0.03833     0.034799      0.99997
+L6_CT                 SET    1568     -0.11347    -0.031072     0.034907      0.99942
+L6b                   SET    1551    -0.070382    -0.019178     0.035259      0.97703
+LAMP5                 SET    1511    -0.034618   -0.0093208     0.034652       0.8411
+Microglia             SET    1552     0.032749     0.008926     0.034709      0.17271
+OPC                   SET    1535    0.0037763    0.0010241     0.034873      0.45688
+Oligodendrocyte       SET    1576     0.022099    0.0060656     0.034084      0.25837
+PAX6                  SET    1502    -0.037823    -0.010156     0.034508      0.86347
+PVALB                 SET    1546    -0.081851     -0.02227     0.034136      0.99175
+Pericyte              SET    1320     0.097624       0.0247     0.035636    0.0030795
+SST                   SET    1527    -0.019125   -0.0051743     0.034833      0.70852
+VIP                   SET    1524    -0.011773   -0.0031823     0.034526      0.63344
+VLMC                  SET    1157     0.075694     0.018012      0.03839     0.024329

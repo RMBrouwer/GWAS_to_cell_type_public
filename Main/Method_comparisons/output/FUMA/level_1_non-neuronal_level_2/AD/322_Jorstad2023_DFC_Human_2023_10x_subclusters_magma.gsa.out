@@ -1,0 +1,14 @@
+# MEAN_SAMPLE_SIZE = 12894
+# TOTAL_GENES = 16727
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+inhibitory     COVAR   16727    -0.029718    -0.061035     0.010485       0.9977
+excitatory     COVAR   16727    -0.021421    -0.049739    0.0082467       0.9953
+Astro          COVAR   16727     0.017495     0.026949    0.0099557     0.039444
+Endo           COVAR   16727     0.013517     0.018576    0.0099086     0.086272
+VLMC           COVAR   16727    -0.012669    -0.015122     0.011967      0.85511
+Oligo          COVAR   16727   -0.0020398   -0.0027381     0.010443      0.57743
+Micro_PVM      COVAR   16727     0.052639     0.058515     0.011384   1.8975e-06
+OPC            COVAR   16727   -0.0066192    -0.010385     0.011821      0.71225

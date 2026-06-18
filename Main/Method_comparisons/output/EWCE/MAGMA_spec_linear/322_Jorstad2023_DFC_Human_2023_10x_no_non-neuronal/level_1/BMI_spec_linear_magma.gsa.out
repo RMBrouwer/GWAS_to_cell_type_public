@@ -1,0 +1,6 @@
+# TOTAL_GENES = 11703
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)
+VARIABLE        TYPE  NGENES         BETA     BETA_STD           SE            P
+excitatory     COVAR   11703    -0.074278    -0.011977      0.10235        0.766
+inhibitory     COVAR   11703      0.07428     0.011977      0.10235        0.234
