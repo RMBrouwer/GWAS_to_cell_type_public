@@ -65,20 +65,20 @@ Description of input (sources)
 Scripts and instructions to preprocess GWAS data and scRNA data
 
 _Main - main analyses containing the scripts and results for the main research questions described above_
-* _Gene_ranking_ 
+* _Gene_ranking_   
 Scripts to compute gene ranking metrics and combine output for rankings to be compared (snellius).  
 These scripts are used in Q1 - Outcome 2, Q2 - Outcome 2 and Q3 - Outcome 2  
 
-* _Methods_
+* _Methods_  
 Scripts to compute the GWAS - to - cell type analyses
 These scripts are used in Q1 - Outcome 1, Q2 - Outcome 1 and Q3 - Outcome 1
-* _Method_comparison_  
+* _Method_comparison_    
 Scripts to combine results of methods and/or gene ranking metrics for Q1
 Scripts, input and output to create figures
-* _Cell_type_manipulation_
-Scripts to create the manipulated datasets for the analysis of the influence of cell type resolution for Q2  
+* _Cell_type_manipulation_  
+Scripts to create the manipulated datasets for the analysis of the influence of cell type resolution for Q2    
 Scripts, input and output to create figures
-* _Donor_subsets_  
+* _Donor_subsets_    
 Scripts to run partitioned variance in the BrainSCOPE dataset  
 Scripts to create the manipulated datasets for the analysis of the influence of donors for Q2  
 Scripts, input and output to create figures
